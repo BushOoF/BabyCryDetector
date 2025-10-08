@@ -1,3 +1,5 @@
 <resources>
-    <string name="app_name">KlabAndroid</string>
+    <string name="app_name">Noona</string>
+    <string name="baby_sleeping">All seems calm and fine..</string>
+    <string name="baby_crying">Please see baby now..</string>
 </resources>
